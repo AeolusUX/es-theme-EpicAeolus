@@ -4,24 +4,24 @@
 
 <view name="basic, detailed, video, grid">
   <text name="nameLabel" extra="true">
-    <text>Wonderswan Color</text>
+    <text>Super Cassette Vision</text>
   </text>
 </view>    
 
 <view name="system">
   <text name="sys_line1" extra="true">
-    <text>Wonderswan</text>
+    <text>Super Cassette</text>
 
   </text>
   <text name="sys_line2" extra="true">
-    <text>Color</text>
+    <text>Vision</text>
 
 </text>
   <text name="shortdescription" extra="true">
-   <text>1999  ·  16-bit Handheld Console</text>
+   <text>1984-1987  ·  8-bit console</text>
   </text>
   <text name="longdescription" extra="true">
-   <text>Powered by a 16 bit central processing unit, it took advantage of a low price point and long battery life in comparison to its competition</text>
+   <text>Successor to the Cassette Vision. Made in Japan but also released in France. 30 Games, 16 released in Europe</text>
   </text>
  </view>
 </theme>

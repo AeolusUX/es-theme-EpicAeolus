@@ -1,0 +1,27 @@
+<theme>
+<formatVersion>7</formatVersion>
+<include>./../theme.xml</include>
+
+<view name="basic, detailed, video, grid">
+  <text name="nameLabel" extra="true">
+    <text>WASM4</text>
+  </text>
+</view>    
+
+<view name="system">
+  <text name="sys_line1" extra="true">
+    <text>WebAssembly</text>
+
+  </text>
+  <text name="sys_line2" extra="true">
+    <text>WASM4</text>
+
+</text>
+  <text name="shortdescription" extra="true">
+   <text>2017  ·  Cross Platform</text>
+  </text>
+  <text name="longdescription" extra="true">
+   <text>4 colors Low-level game console using WebAssembly. ROMs are small, self-contained .wasm files</text>
+  </text>
+ </view>
+</theme>
