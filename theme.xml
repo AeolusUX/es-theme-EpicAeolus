@@ -24,6 +24,10 @@ This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAl
         <include name="on" displayName="${on}"/>
         <include name="off" displayName="${off}">./_art/settings/controllers.xml</include>
     </subset>
+	<subset name="boxart" displayName="Show box art(thumbnail) in video view">
+        <include name="HIDE" displayName="${on}"/>
+        <include name="SHOW" displayName="${off}">./_art/settings/boxart.xml</include>
+    </subset>
 
 <view name="system">
     <image name="background" extra="true">
@@ -281,11 +285,18 @@ This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAl
       	    <reflexion>0.15 0.0</reflexion>
             <zIndex>32</zIndex>
         </image>
+        <image name="md_thumbnail">
+            <origin>0.5 0.5</origin>
+            <pos>0.405 0.63</pos>
+            <visible>${boxartVisibility}</visible>
+            <maxSize>0.200 0.400</maxSize>
+            <zIndex>33</zIndex>    
+        </image>
       <rating name="md_rating">
          <origin>0.5 0.5</origin>       
          <pos>0.39 0.85</pos>
          <size>0.06 0.06</size>
-         <zIndex>33</zIndex>
+         <zIndex>34</zIndex>
          <filledPath>./_art/star_full.png</filledPath>
          <unfilledPath>./_art/star_hollow.png</unfilledPath>
       </rating>
